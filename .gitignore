@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+workspace/
+.claude/
+
+# generated submission files
+*.docx
+*.pptx
+*.pdf
